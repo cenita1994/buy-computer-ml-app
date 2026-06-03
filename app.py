@@ -11,8 +11,9 @@ from dotenv import load_dotenv
 app = Flask(
     __name__,
     template_folder="html",
-    static_folder="."
+    static_folder=""
 )
+
 CORS(app)
 
 @app.route("/")
