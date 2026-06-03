@@ -1,6 +1,6 @@
 
 from flask_cors import CORS
-from flask import Flask, request, jsonify, send_file
+from flask import Flask, request, jsonify, render_template
 import pickle
 import pandas as pd
 import google.generativeai as genai
@@ -8,12 +8,16 @@ import google.generativeai as genai
 import os
 from dotenv import load_dotenv
 
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    template_folder="html",
+    static_folder="."
+)
 CORS(app)
 
 @app.route("/")
 def home():
-    return send_file("html/index.html")
+    return render_template("index.html")
 
 load_dotenv()
 

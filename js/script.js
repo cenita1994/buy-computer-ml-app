@@ -13,7 +13,7 @@ function predict() {
     credit_rating: document.getElementById("credit").value,
   };
 
-  fetch("http://127.0.0.1:5000/predict", {
+  fetch("/predict", {
     method: "POST",
 
     headers: {
