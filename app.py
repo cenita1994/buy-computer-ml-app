@@ -1,14 +1,20 @@
+
 from flask_cors import CORS
 from flask import Flask, request, jsonify
 import pickle
 import pandas as pd
 import google.generativeai as genai
 
+import os
+from dotenv import load_dotenv
+
 app = Flask(__name__)
 CORS(app)
 
+load_dotenv()
+
 genai.configure(
-    api_key="YOUR_GEMINI_API_KEY"
+    api_key=os.getenv("GEMINI_API_KEY")
 )
 
 gemini_model = genai.GenerativeModel(

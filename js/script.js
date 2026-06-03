@@ -29,13 +29,13 @@ function predict() {
 
         <div class="result">
 
-        <h3>Prediction Result</h3>
+        <h3>Prediction Result:</h3>
 
 
         <h2>${result.prediction}</h2>
 
 
-        <h3>AI Interpretation</h3>
+        <h3>Interpretation: </h3>
 
 
         <p>
