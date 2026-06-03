@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <title>AI Buy Computer Prediction</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="form-card">
+        <h1>AI Customer Prediction</h1>
+
+        <p class="subtitle">Random Forest Machine Learning Model</p>
+
+        <label>Age Group</label>
+
+        <select id="age">
+          <option value="<=30"><=30</option>
+
+          <option value="31...40">31 - 40</option>
+
+          <option value=">40">>40</option>
+        </select>
+
+        <label>Income Level</label>
+
+        <select id="income">
+          <option value="High">High</option>
+
+          <option value="Medium">Medium</option>
+
+          <option value="Low">Low</option>
+        </select>
+
+        <label>Student Status</label>
+
+        <select id="student">
+          <option value="Yes">Yes</option>
+
+          <option value="No">No</option>
+        </select>
+
+        <label>Credit Rating</label>
+
+        <select id="credit">
+          <option value="Fair">Fair</option>
+
+          <option value="Excellent">Excellent</option>
+        </select>
+
+        <button onclick="predict()">Analyze Customer</button>
+      </div>
+
+      <div class="result-card">
+        <h2>Prediction Analysis</h2>
+
+        <div id="result">Waiting for customer information...</div>
+      </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
